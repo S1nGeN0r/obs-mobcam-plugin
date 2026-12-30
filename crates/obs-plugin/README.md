@@ -16,6 +16,9 @@ The iPhone or iPad is connected over a USB cable, so the computer must be able
 to talk to it. Each operating system needs something different for that; see the
 install section below.
 
+See [Lowest latency](../../README.md#lowest-latency) for the Moblin settings that give the
+lowest latency.
+
 ## Install
 
 Every release is on the

@@ -17,6 +17,9 @@ Linux only.
 - PulseAudio, PipeWire or ALSA, for the microphone, and its development
   package when building. The video keeps going without any of them.
 
+See [Lowest latency](../../README.md#lowest-latency) for the Moblin settings that give the
+lowest latency.
+
 ## Build and install
 
 Install a [rustup](https://rustup.rs) toolchain, the build dependencies and
